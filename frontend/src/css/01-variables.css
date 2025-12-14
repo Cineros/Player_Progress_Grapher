@@ -1,0 +1,20 @@
+:root {
+    /* Colors */
+    --color-bg: #e4dfd7;
+    --color-fg: #1f1f1f;
+    --accent: rgb(252, 167, 89);
+    --nav-bg: #535353;
+    --nav-hover: #616161;
+    --link: #61dafb;
+    --muted: #666;
+    --news-link: #68a6e0;
+    --news-link-light: #337cf1;
+
+    /* Sizes */
+    --nav-height: 48px;
+    --nav-gap: 4px;
+    --btn-radius: 3px;
+
+    /* Layout */
+    --max-width: 920px;
+}

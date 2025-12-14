@@ -1,0 +1,66 @@
+.app-nav {
+    width: 100%;
+    background: var(--nav-bg);
+    border: 2px inset #000;
+    box-sizing: border-box;
+}
+
+.nav-list {
+    display: flex;
+    align-items: stretch;
+    gap: var(--nav-gap);
+    margin: 0;
+    padding: 0 1rem;
+    list-style: none;
+    height: var(--nav-height);
+    box-sizing: border-box;
+}
+
+/* Right group inside nav */
+.nav-right {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 8px;
+}
+
+.nav-right li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 0 12px;
+    min-width: 100px;
+    text-decoration: none;
+    color: #fff;
+    background: transparent;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background 150ms ease;
+    flex: 0 0 auto;
+}
+
+.nav-button:hover {
+    background: var(--nav-hover);
+    color: #fff;
+}
+
+.nav-button--compact {
+    padding: 0 8px;
+    min-width: 44px;
+}
+
+.nav-right li .nav-button,
+.nav-right li .toggle-button {
+    height: 40px;
+    width: 40px;
+    padding: 0;
+}

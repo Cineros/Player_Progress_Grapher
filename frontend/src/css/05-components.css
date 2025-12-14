@@ -1,0 +1,27 @@
+.toggle-button {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    background-color: #ffcc00;
+    color: #1f1f1f;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+
+.toggle-button.on {
+    background-color: #333;
+    color: #f3f3f3;
+}
+.toggle-button:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width: 640px) {
+    .toggle-button {
+        width: 30px;
+        height: 30px;
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,99 @@
+.App {
+    text-align: center;
+}
+.App-logo {
+    height: 40vmin;
+    pointer-events: none;
+}
+@keyframes app-logo-spin {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .App-logo {
+        animation: app-logo-spin infinite 20s linear;
+    }
+    body {
+        background-color: var(--color-bg);
+        color: var(--color-fg);
+    }
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    color: inherit;
+}
+h1 {
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: linear-gradient(to bottom, #727272, #272727);
+    padding: 0.25rem 0.5rem;
+}
+h2 {
+    font-size: 1.5rem;
+    text-align: center;
+}
+h3 {
+    font-size: 1.25rem; 
+    font-family: 'Times New Roman', Times, serif;
+    border: 2px outset #505050;
+    padding: 5px;
+    border-radius: 2px;
+
+    position: sticky; 
+    top: 0; 
+    z-index: 10; 
+    background-color: #f0f0f0; 
+    color: #000; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+body.dark-mode h3 {
+    border: 2px outset #808080; 
+    background-color: #585858; 
+    color: #f3f4f6; /* light text */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+h3 + * {
+    overflow: hidden;
+}
+.scrollable-section {
+    max-height: 500px;
+    overflow-y: auto;
+    position: relative;
+}
+
+h4 {
+    font-size: 1rem;
+    display: inline-flex;
+    padding-right: 0;
+}
+
+/* Basic article */
+article {
+    margin-bottom: 0.25rem;
+    text-align: left;
+    padding: 4px;
+    border: 2px outset var(--accent);
+}
+
+/* utility */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem;
+    box-sizing: border-box;
+}

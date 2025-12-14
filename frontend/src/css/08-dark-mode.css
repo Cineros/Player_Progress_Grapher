@@ -1,0 +1,36 @@
+body.dark-mode {
+    background-image: linear-gradient(
+        to left,
+        rgb(32, 32, 32),
+        rgb(65, 65, 65),
+        rgb(32, 32, 32)
+    );
+    background-color: rgb(65, 65, 65);
+    color: #fff;
+}
+
+/* nav and button colors */
+body.dark-mode .nav-button {
+    color: #fff;
+}
+body.dark-mode .nav-button:hover {
+    background: #777;
+}
+
+body.dark-mode .blog-post {
+    background-color: rgb(50, 50, 50);
+    color: white;
+    border-color: rgb(200, 160, 50);
+}
+body.dark-mode .blog-post small {
+    color: #ccc;
+}
+
+/* news */
+body.dark-mode .news-article {
+    background-color: rgba(255, 255, 255, 0.02);
+    border-color: rgb(200, 160, 50);
+}
+body.dark-mode .news-article .meta {
+    color: #d7d7d7;
+}
